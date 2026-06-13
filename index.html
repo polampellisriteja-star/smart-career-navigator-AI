@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Smart Career Navigator AI</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="left-panel">
+
+<h1>Smart Career Navigator AI</h1>
+
+<p>
+Discover your ideal tech career through
+interactive assessments and personalized recommendations.
+</p>
+
+<div class="features">
+
+<div class="feature-card">
+<h3>15+</h3>
+<p>Career Paths</p>
+</div>
+
+<div class="feature-card">
+<h3>1000+</h3>
+<p>Students Guided</p>
+</div>
+
+<div class="feature-card">
+<h3>95%</h3>
+<p>Success Rate</p>
+</div>
+
+</div>
+
+</div>
+
+<div class="right-panel">
+    <div class="github-section">
+
+    <h2>GitHub Profile Analyzer</h2>
+
+    <div class="search-box">
+
+        <input
+            type="text"
+            id="username"
+            placeholder="Enter GitHub Username">
+
+        <button onclick="getProfile()">
+            Analyze
+        </button>
+
+    </div>
+
+    <div id="profileCard"></div>
+
+</div>
+
+<div class="quiz-card">
+
+<h2>Career Assessment</h2>
+
+<div class="progress-bar">
+<div class="progress" id="progress"></div>
+</div>
+
+<h3 id="question"></h3>
+
+<div id="answers"></div>
+
+<button id="nextBtn" class="next-btn">
+Next →
+</button>
+
+</div>
+
+<div id="result" class="result-box"></div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+<script src="github.js"></script>
+
+</body>
+</html>
